@@ -9,6 +9,9 @@
 </div>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/rajeev-pisupati-5785083a2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Rajeev%20Pisupati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Rajeev Pisupati" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=rajeevpisupati927&style=for-the-badge&color=0077B6&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://github.com/rajeevpisupati927?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-7%20Public-03045E?style=for-the-badge&logo=github&logoColor=white" alt="7 Public Repositories" />
@@ -57,8 +60,8 @@ rajeevpisupati927
     </td>
     <td width="50%" valign="top">
       <h3>Marvel-Agent</h3>
-      <p><b>Streaming Agentic AI Databank</b></p>
-      <p>Interactive streaming MCU AI assistant built on Next.js 16, React 19, Vercel AI SDK (<code>@ai-sdk/google</code>), Zod schemas, and Tailwind CSS v4.</p>
+      <p><b>Interactive Marvel Studios AI Databank</b></p>
+      <p>AI chatbot interface powered by Next.js 16, React 19, Google Gemini (<code>@google/generative-ai</code> &amp; Vercel AI SDK), Markdown responses, and instant curated MCU lore retrieval.</p>
       <p><code>Next.js 16</code> <code>Vercel AI SDK</code> <code>Gemini</code> <code>Tailwind</code></p>
       <a href="https://marvelagent.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Marvel-Agent Live" /></a>
       <a href="https://github.com/rajeevpisupati927/Marvel-Agent"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Marvel-Agent Source" /></a>
@@ -92,8 +95,8 @@ rajeevpisupati927
     </td>
     <td width="50%" valign="top">
       <h3>Public Grievance System</h3>
-      <p><b>NLP-Routed Civic Tech Portal</b></p>
-      <p>Citizen grievance platform using React 18, Framer Motion, and multilingual keyword routing across Water Works, Sanitation, Roads, and Electricity boards.</p>
+      <p><b>NLP-Routed Civic Tech &amp; AI Portal</b></p>
+      <p>Citizen grievance portal built with React 18, Framer Motion, and Tailwind CSS featuring English/Hinglish AI interim remedies and keyword routing to municipal portals.</p>
       <p><code>React 18</code> <code>Framer Motion</code> <code>Tailwind</code> <code>Vite</code></p>
       <a href="https://public-grievance-system-vert.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Public Grievance Live" /></a>
       <a href="https://github.com/rajeevpisupati927/public-grievance-system"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Public Grievance Source" /></a>
@@ -131,6 +134,12 @@ rajeevpisupati927
     <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajeev-pisupati-5785083a2/">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+</p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03045E,50:0077B6,100:00B4D8&height=110&section=footer" width="100%" alt="Rajeev Pisupati Footer" />
