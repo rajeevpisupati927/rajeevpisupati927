@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rajeev-pisupati-5785083a2/">
+  <a href="https://www.linkedin.com/in/rajeev-pisupati/">
     <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/badges/linkedin.svg" height="28" alt="LinkedIn — Rajeev Pisupati" />
   </a>
   <a href="https://www.facebook.com/profile.php?id=61594438300038">
@@ -161,7 +161,7 @@ rajeevpisupati927
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rajeev-pisupati-5785083a2/">
+  <a href="https://www.linkedin.com/in/rajeev-pisupati/">
     <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/badges/linkedin-connect.svg" height="28" alt="Connect on LinkedIn" />
   </a>
   &nbsp;
