@@ -47,66 +47,90 @@ rajeevpisupati927
 
 ---
 
-### Featured Projects
+### Pinned Projects
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>Swasthya Saathi (MedShield)</h3>
-      <p><b>Healthcare AI · Offline-First Web &amp; Android (ZENITH '26)</b></p>
-      <p>Mobile-first ASHA worker app with offline SQLite, pre-visit briefs, daily spaced-repetition quiz, Read Aloud TTS, and a 6-gate deterministic safety RAG backend (BM25 + E5 ONNX + Qwen2.5 GGUF).</p>
-      <p><code>React 19</code> <code>TypeScript</code> <code>Capacitor</code> <code>FastAPI</code></p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/rajeevpisupati927/Zenith-Venlix">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/zenith-venlix.svg" width="100%" alt="Zenith-Venlix — Swasthya Saathi" />
+      </a>
+      <br />
       <a href="https://github.com/rajeevpisupati927/Zenith-Venlix"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Zenith-Venlix Source" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>Marvel-Agent</h3>
-      <p><b>Interactive Marvel Studios AI Databank</b></p>
-      <p>AI chatbot interface powered by Next.js 16, React 19, Google Gemini (<code>@google/generative-ai</code> &amp; Vercel AI SDK), Markdown responses, and instant curated MCU lore retrieval.</p>
-      <p><code>Next.js 16</code> <code>Vercel AI SDK</code> <code>Gemini</code> <code>Tailwind</code></p>
-      <a href="https://marvelagent.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Marvel-Agent Live" /></a>
-      <a href="https://github.com/rajeevpisupati927/Marvel-Agent"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Marvel-Agent Source" /></a>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/akhile01/capabl">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/capabl.svg" width="100%" alt="akhile01/capabl — AdaptEd" />
+      </a>
+      <br />
+      <a href="https://github.com/akhile01/capabl"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="AdaptEd Source" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>J.A.R.V.I.S.</h3>
-      <p><b>Voice-Activated Holographic AI Assistant</b></p>
-      <p>Continuous Web Speech voice loop with a pure CSS 3D holographic armor carousel, animated Arc Reactor HUD, Flask API, and Groq LLM inference.</p>
-      <p><code>Flask</code> <code>Groq LLM</code> <code>CSS 3D</code> <code>Web Speech</code></p>
-      <a href="https://jarvis-viraj3.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Jarvis Live" /></a>
-      <a href="https://github.com/rajeevpisupati927/Jarvis"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Jarvis Source" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Venlix AI</h3>
-      <p><b>Smart Delivery Failure Prediction Platform</b></p>
-      <p>End-to-end logistics ML system predicting delivery risks from traffic, weather, distance, and driver history via XGBoost, SQLAlchemy, SQLite, and FastAPI.</p>
-      <p><code>FastAPI</code> <code>XGBoost</code> <code>SQLite</code> <code>Python</code></p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/rajeevpisupati927/VenlixAI-Dupli-">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/venlix-ai.svg" width="100%" alt="VenlixAI-Dupli-" />
+      </a>
+      <br />
       <a href="https://github.com/rajeevpisupati927/VenlixAI-Dupli-"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="VenlixAI Source" /></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Shivam Dental Clinic</h3>
-      <p><b>Mobile-First Healthcare Clinic Platform</b></p>
-      <p>Responsive clinic experience built with Next.js and TypeScript focused on accessibility, service clarity, and streamlined appointment booking.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://shivam-dental.vercel.app">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/shivam-dental.svg" width="100%" alt="shivam-dental Live App" />
+      </a>
+      <br />
       <a href="https://shivam-dental.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Shivam Dental Live" /></a>
       <a href="https://github.com/rajeevpisupati927/shivam-dental"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Shivam Dental Source" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>Public Grievance System</h3>
-      <p><b>NLP-Routed Civic Tech &amp; AI Portal</b></p>
-      <p>Citizen grievance portal built with React 18, Framer Motion, and Tailwind CSS featuring English/Hinglish AI interim remedies and keyword routing to municipal portals.</p>
-      <p><code>React 18</code> <code>Framer Motion</code> <code>Tailwind</code> <code>Vite</code></p>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://public-grievance-system-vert.vercel.app">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/public-grievance.svg" width="100%" alt="public-grievance-system Live App" />
+      </a>
+      <br />
       <a href="https://public-grievance-system-vert.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Public Grievance Live" /></a>
       <a href="https://github.com/rajeevpisupati927/public-grievance-system"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Public Grievance Source" /></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/12swaran/pomodoro_timer">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/pomodoro-timer.svg" width="100%" alt="12swaran/pomodoro_timer — Little Study" />
+      </a>
+      <br />
+      <a href="https://github.com/12swaran/pomodoro_timer"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Little Study Source" /></a>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  Also check out <a href="https://github.com/rajeevpisupati927/aspireup-agentic-ai"><b>aspireup-agentic-ai</b></a> — FastAPI + LangServe + LangChain scoped tool-calling agent integrated with Open-Meteo &amp; Google Gemini.
-</p>
+### More Live AI Apps &amp; Agents
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://marvelagent.vercel.app">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/marvel-agent.svg" width="100%" alt="Marvel-Agent" />
+      </a>
+      <br />
+      <a href="https://marvelagent.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Marvel-Agent Live" /></a>
+      <a href="https://github.com/rajeevpisupati927/Marvel-Agent"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Marvel-Agent Source" /></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://jarvis-viraj3.vercel.app">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/jarvis.svg" width="100%" alt="Jarvis" />
+      </a>
+      <br />
+      <a href="https://jarvis-viraj3.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Jarvis Live" /></a>
+      <a href="https://github.com/rajeevpisupati927/Jarvis"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Jarvis Source" /></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/rajeevpisupati927/aspireup-agentic-ai">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/aspireup-agent.svg" width="100%" alt="aspireup-agentic-ai" />
+      </a>
+      <br />
+      <a href="https://github.com/rajeevpisupati927/aspireup-agentic-ai"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="aspireup-agentic-ai Source" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 

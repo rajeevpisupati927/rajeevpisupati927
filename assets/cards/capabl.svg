@@ -1,0 +1,50 @@
+<svg width="400" height="158" viewBox="0 0 400 158" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="akhile01 / capabl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0d1526" />
+    </linearGradient>
+    <linearGradient id="topShimmer" x1="-100%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#03045E" />
+      <stop offset="35%" stop-color="#0077B6" />
+      <stop offset="65%" stop-color="#00B4D8" />
+      <stop offset="85%" stop-color="#90E0EF" />
+      <stop offset="100%" stop-color="#03045E" />
+      <animate attributeName="x1" values="-100%;100%" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+    <radialGradient id="glowSpot" cx="88%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00B4D8" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="398" height="156" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="398" height="156" rx="14" fill="url(#bgGrad)" />
+    <rect x="1" y="1" width="398" height="156" rx="14" fill="url(#glowSpot)" />
+    <rect x="1" y="1" width="398" height="4" fill="url(#topShimmer)" />
+  </g>
+  <rect x="1" y="1" width="398" height="156" rx="14" stroke="#0077B6" stroke-opacity="0.55" stroke-width="1.2" />
+
+  <!-- Repo Icon -->
+  <path d="M24 22.5A2.5 2.5 0 0 1 26.5 20h7.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 1 1 0-1.5h1.75v-2h-7a1 1 0 0 0-.714 1.7.75.75 0 0 1-1.072 1.05A2.495 2.495 0 0 1 24 31.5v-9Zm9.5-1V29h-7c-.356 0-.694.074-1 .208V22.5a1 1 0 0 1 1-1h7Z" fill="#00B4D8" />
+  <text x="43" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">akhile01 / capabl</text>
+
+  <!-- Status Badge -->
+  <rect x="292" y="19" width="88" height="22" rx="11" fill="#081b4b" stroke="#0077B6" stroke-opacity="0.7" stroke-width="1" />
+      <text x="336" y="34" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" fill="#CAF0F8" letter-spacing="0.04em">MULTI-AGENT</text>
+
+  <!-- Description -->
+  <text x="22" y="66" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#cbd5e1">AdaptEd AI-powered adaptive learning platform</text>
+  <text x="22" y="86" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#94a3b8">Socratic feedback, ChromaDB RAG &amp; SM-2 reviews</text>
+
+  <!-- Footer -->
+  <line x1="22" y1="108" x2="378" y2="108" stroke="#1e293b" stroke-width="1" />
+  <circle cx="28" cy="131" r="5.5" fill="#3572A5" />
+  <text x="40" y="135" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Python</text>
+  <text x="142" y="135" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" fill="#90E0EF">FastAPI · LangGraph · Gemini</text>
+  <text x="376" y="135" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#00B4D8">&#8599;</text>
+</svg>
