@@ -19,8 +19,8 @@
   <a href="https://github.com/rajeevpisupati927?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-7%20Public-03045E?style=for-the-badge&logo=github&logoColor=white" height="28" alt="7 Public Repositories" />
   </a>
-  <a href="https://marvelagent.vercel.app">
-    <img src="https://img.shields.io/badge/Vercel%20Deployments-4%20Live-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="4 Live Vercel Apps" />
+  <a href="https://public-grievance-system-vert.vercel.app">
+    <img src="https://img.shields.io/badge/Vercel-Public%20Grievance-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="Public Grievance System on Vercel" />
   </a>
 </p>
 
@@ -33,7 +33,7 @@ rajeevpisupati927
 ├── Focus      : Frontend Architecture · Agentic AI · Offline-First Healthcare & Civic UX
 ├── Flagship   : Swasthya Saathi (MedShield) — ASHA Field App + Offline CPU RAG (ZENITH '26)
 ├── Zenlio     : Sharing builds & updates via Zenlio on Facebook
-├── Live Apps  : marvelagent.vercel.app · jarvis-viraj3.vercel.app · shivam-dental.vercel.app
+├── Live App   : public-grievance-system-vert.vercel.app
 └── Core Loop  : Clean Design Systems -> FastAPI / LangChain / XGBoost -> Production Ship
 ```
 
@@ -79,11 +79,10 @@ rajeevpisupati927
       <a href="https://github.com/rajeevpisupati927/VenlixAI-Dupli-"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="VenlixAI Source" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://shivam-dental.vercel.app">
-        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/shivam-dental.svg" width="100%" alt="shivam-dental Live App" />
+      <a href="https://github.com/rajeevpisupati927/shivam-dental">
+        <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/shivam-dental.svg" width="100%" alt="shivam-dental" />
       </a>
       <br />
-      <a href="https://shivam-dental.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Shivam Dental Live" /></a>
       <a href="https://github.com/rajeevpisupati927/shivam-dental"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Shivam Dental Source" /></a>
     </td>
   </tr>
@@ -106,24 +105,22 @@ rajeevpisupati927
   </tr>
 </table>
 
-### More Live AI Apps &amp; Agents
+### More AI Apps &amp; Agents
 
 <table width="100%">
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://marvelagent.vercel.app">
+      <a href="https://github.com/rajeevpisupati927/Marvel-Agent">
         <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/marvel-agent.svg" width="100%" alt="Marvel-Agent" />
       </a>
       <br />
-      <a href="https://marvelagent.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Marvel-Agent Live" /></a>
       <a href="https://github.com/rajeevpisupati927/Marvel-Agent"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Marvel-Agent Source" /></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://jarvis-viraj3.vercel.app">
+      <a href="https://github.com/rajeevpisupati927/Jarvis">
         <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/cards/jarvis.svg" width="100%" alt="Jarvis" />
       </a>
       <br />
-      <a href="https://jarvis-viraj3.vercel.app"><img src="https://img.shields.io/badge/Live%20App-00B4D8?style=flat-square&logo=vercel&logoColor=white" alt="Jarvis Live" /></a>
       <a href="https://github.com/rajeevpisupati927/Jarvis"><img src="https://img.shields.io/badge/Source-03045E?style=flat-square&logo=github&logoColor=white" alt="Jarvis Source" /></a>
     </td>
     <td width="33%" align="center" valign="top">

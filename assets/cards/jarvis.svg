@@ -34,12 +34,8 @@
   <text x="43" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Jarvis</text>
 
   <!-- Status Badge -->
-  <rect x="292" y="19" width="88" height="22" rx="11" fill="#062c3b" stroke="#00B4D8" stroke-opacity="0.7" stroke-width="1" />
-      <circle cx="303" cy="30" r="3.4" fill="#00B4D8">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
-      <animate attributeName="r" values="3.2;4.3;3.2" dur="2s" repeatCount="indefinite" />
-    </circle>
-    <text x="342" y="34" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" fill="#90E0EF" letter-spacing="0.04em">LIVE APP</text>
+  <rect x="292" y="19" width="88" height="22" rx="11" fill="#081b4b" stroke="#0077B6" stroke-opacity="0.7" stroke-width="1" />
+  <text x="336" y="34" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" fill="#CAF0F8" letter-spacing="0.04em">VOICE HUD</text>
 
   <!-- Description -->
   <text x="22" y="66" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#cbd5e1">Voice-activated AI assistant with 3D HUD UI</text>
