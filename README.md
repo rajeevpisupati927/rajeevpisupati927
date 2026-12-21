@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03045E,50:0077B6,100:00B4D8&height=210&section=header&text=Rajeev%20Pisupati&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Frontend%20Architect%20%C2%B7%20Full-Stack%20%26%20Applied%20AI&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Rajeev Pisupati Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03045E,50:0077B6,100:00B4D8&height=210&section=header&text=Rajeev%20Pisupati&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Frontend%20Architect%20%C2%B7%20Full-Stack%20%7C%20Applied%20AI&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Rajeev Pisupati Header" />
 </div>
 
 <div align="center">
@@ -10,14 +10,17 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rajeev-pisupati-5785083a2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Rajeev%20Pisupati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Rajeev Pisupati" />
+    <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/badges/linkedin.svg" height="28" alt="LinkedIn — Rajeev Pisupati" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=rajeevpisupati927&style=for-the-badge&color=0077B6&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://www.facebook.com/profile.php?id=61594438300038">
+    <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/badges/zenlio-facebook.svg" height="28" alt="Zenlio on Facebook" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=rajeevpisupati927&style=for-the-badge&color=0077B6&label=PROFILE+VIEWS" height="28" alt="Profile Views" />
   <a href="https://github.com/rajeevpisupati927?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-7%20Public-03045E?style=for-the-badge&logo=github&logoColor=white" alt="7 Public Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-7%20Public-03045E?style=for-the-badge&logo=github&logoColor=white" height="28" alt="7 Public Repositories" />
   </a>
   <a href="https://marvelagent.vercel.app">
-    <img src="https://img.shields.io/badge/Vercel%20Deployments-4%20Live-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" alt="4 Live Vercel Apps" />
+    <img src="https://img.shields.io/badge/Vercel%20Deployments-4%20Live-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="4 Live Vercel Apps" />
   </a>
 </p>
 
@@ -29,6 +32,7 @@
 rajeevpisupati927
 ├── Focus      : Frontend Architecture · Agentic AI · Offline-First Healthcare & Civic UX
 ├── Flagship   : Swasthya Saathi (MedShield) — ASHA Field App + Offline CPU RAG (ZENITH '26)
+├── Zenlio     : Sharing builds & updates via Zenlio on Facebook
 ├── Live Apps  : marvelagent.vercel.app · jarvis-viraj3.vercel.app · shivam-dental.vercel.app
 └── Core Loop  : Clean Design Systems -> FastAPI / LangChain / XGBoost -> Production Ship
 ```
@@ -161,7 +165,11 @@ rajeevpisupati927
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rajeev-pisupati-5785083a2/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/badges/linkedin-connect.svg" height="28" alt="Connect on LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://www.facebook.com/profile.php?id=61594438300038">
+    <img src="https://raw.githubusercontent.com/rajeevpisupati927/rajeevpisupati927/main/assets/badges/zenlio-follow.svg" height="28" alt="Zenlio on Facebook" />
   </a>
 </p>
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="28" viewBox="0 0 188 28" role="img" aria-label="Connect on LinkedIn">
+  <title>Connect on LinkedIn</title>
+  <rect width="188" height="28" rx="4" fill="#0A66C2" />
+  <g transform="translate(12, 6)">
+    <path d="M13.63 0H2.37A2.37 2.37 0 0 0 0 2.37v11.26A2.37 2.37 0 0 0 2.37 16h11.26A2.37 2.37 0 0 0 16 13.63V2.37A2.37 2.37 0 0 0 13.63 0ZM4.82 13.4H2.45V6h2.37v7.4ZM3.63 4.98a1.37 1.37 0 1 1 0-2.74 1.37 1.37 0 0 1 0 2.74ZM13.55 13.4h-2.37V9.43c0-.95-.02-2.16-1.32-2.16-1.32 0-1.52 1.03-1.52 2.09v4.04H5.97V6h2.27v1.01h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.84 1.58 2.84 3.63v3.99Z" fill="#ffffff" />
+  </g>
+  <text x="108" y="18" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="0.06em">CONNECT ON LINKEDIN</text>
+</svg>
